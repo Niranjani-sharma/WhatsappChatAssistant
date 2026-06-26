@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Training data - private WhatsApp chats (contains PII, not for distribution)
+combined_text.txt
+data/
+fine_tuning.json
+
+# Model checkpoints - large binary files
+*.pth
+pre_training/
+fine_tuning/
+
+# Environment variables / secrets
+.env
+*.env
+*.env.local
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and coverage
+*.log
+*.coverage
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
